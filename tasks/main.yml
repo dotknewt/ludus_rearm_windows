@@ -10,11 +10,11 @@
 
 - name: Rearm windows evalution licence
   ansible.windows.win_command: cscript.exe C:\WINDOWS\system32\slmgr.vbs /rearm
-  register: rearm_result
+  register: ludus_rearm_windows_rearm_result
 
 - name: Print return information from the previous task
   ansible.builtin.debug:
-    var: rearm_result
+    var: ludus_rearm_windows_rearm_result
     verbosity: 2
 
 - name: Reboot to apply changes

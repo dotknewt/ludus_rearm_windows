@@ -13,7 +13,7 @@ Rearm the Windows evaluation license.
 roles:
   - name: dotknewt.ludus_rearm_windows
     src: https://github.com/dotknewt/ludus_rearm_windows
-    version: 1.1.0
+    version: 2.0.0
 collections:
   - name: ansible.windows
 ```
@@ -32,6 +32,11 @@ This role has no variables.
 <!-- END ROLE STANDARD -->
 
 ## Additional information
+
+### Breaking changes in 2.0.0
+
+The role name and public inputs are unchanged. The internal task result
+variable `rearm_result` was renamed to `ludus_rearm_windows_rearm_result`.
 
 The role reboots the host after rearming.
 
