@@ -13,7 +13,6 @@ Rearm the Windows evaluation license.
 roles:
   - name: dotknewt.ludus_rearm_windows
     src: https://github.com/dotknewt/ludus_rearm_windows
-    version: 2.0.0
 collections:
   - name: ansible.windows
 ```
